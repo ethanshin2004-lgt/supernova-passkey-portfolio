@@ -1,0 +1,217 @@
+
+/* 기본 설정 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: "Malgun Gothic", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* 상단 메뉴 */
+header {
+    background-color: #111827;
+    border-bottom: 1px solid #334155;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #60a5fa;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #60a5fa;
+}
+
+/* 전체 콘텐츠 */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px;
+}
+
+/* 자기소개 */
+#about {
+    margin-bottom: 24px;
+}
+
+.subtitle {
+    color: #60a5fa;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: clamp(26px, 3vw, 40px);
+    margin: 8px 0 12px;
+    line-height: 1.3;
+}
+
+#about p {
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* 프로젝트 카드 */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.project-card {
+    background-color: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 14px;
+    padding: 20px;
+    overflow-wrap: anywhere;
+}
+
+.project-card:hover {
+    border-color: #60a5fa;
+}
+
+.category {
+    color: #93c5fd;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    color: #ffffff;
+    font-size: 19px;
+    margin: 8px 0 12px;
+}
+
+.project-card p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* 근거 보기 버튼 */
+.evidence-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.evidence-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* 키보드 접근성 */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 4px;
+}
+
+/* 실습 근거 */
+.evidence {
+    margin-top: 12px;
+    padding: 12px;
+    background-color: #0f172a;
+    border-left: 3px solid #60a5fa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* 기술 목록 */
+#skills {
+    margin-top: 24px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list span {
+    background-color: #1e293b;
+    color: #bfdbfe;
+    border: 1px solid #475569;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* 하단 영역 */
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    padding: 16px;
+    border-top: 1px solid #334155;
+}
+
+/* 작은 화면 대응 */
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 18px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+}
+
+/* 움직임 줄이기 설정 */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

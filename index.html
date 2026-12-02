@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPERNOVA | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="#about">SUPERNOVA</a>
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#skills">SKILLS</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <p class="subtitle">IT INFRASTRUCTURE & SECURITY</p>
+            <h1>문제를 분석하고, 해결하며 성장합니다.</h1>
+            <p>
+                안녕하세요. IT 인프라와 정보보안에 관심을 가지고
+                시스템 구축 및 네트워크 기술을 학습하고 있습니다.
+            </p>
+            <p>
+                다양한 실습을 통해 문제 해결 능력과
+                시스템 관리 역량을 키우고 있습니다.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <span class="category">LINUX</span>
+                    <h3>Web / DB 서버 구축</h3>
+                    <p><strong>상황:</strong> 웹 서버와 데이터베이스 연동이 필요했습니다.</p>
+                    <p><strong>행동:</strong> Apache, PHP, MySQL을 구성하고 연결 오류를 해결했습니다.</p>
+                    <p><strong>결과:</strong> 웹페이지에서 DB 데이터를 출력했습니다.</p>
+
+                    <button type="button" class="evidence-btn"
+                        aria-expanded="false" aria-controls="evidence1">
+                        근거 보기
+                    </button>
+
+                    <div id="evidence1" class="evidence" hidden>
+                        PHP 웹페이지에서 MySQL 성적 테이블의
+                        데이터가 정상적으로 출력되는 것을 확인했습니다.
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="category">WINDOWS SERVER</span>
+                    <h3>Active Directory 구축</h3>
+                    <p><strong>상황:</strong> 사용자별 접근 권한 관리가 필요했습니다.</p>
+                    <p><strong>행동:</strong> OU, 보안 그룹, GPO 및 공유 폴더를 구성했습니다.</p>
+                    <p><strong>결과:</strong> 사용자별 접근 권한을 차등 적용했습니다.</p>
+
+                    <button type="button" class="evidence-btn"
+                        aria-expanded="false" aria-controls="evidence2">
+                        근거 보기
+                    </button>
+
+                    <div id="evidence2" class="evidence" hidden>
+                        개발 그룹의 파일 생성과 감사 대상이 아닌
+                        읽기 전용 그룹의 파일 수정 차단을 검증했습니다.
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="category">SECURITY</span>
+                    <h3>Identity Management</h3>
+                    <p><strong>상황:</strong> 서버별 사용자 접근 제어가 필요했습니다.</p>
+                    <p><strong>행동:</strong> FreeIPA의 HBAC 및 Sudo 정책을 구성했습니다.</p>
+                    <p><strong>결과:</strong> 그룹별 접근 허용 및 차단을 검증했습니다.</p>
+
+                    <button type="button" class="evidence-btn"
+                        aria-expanded="false" aria-controls="evidence3">
+                        근거 보기
+                    </button>
+
+                    <div id="evidence3" class="evidence" hidden>
+                        HBAC 정책 테스트를 통해 사용자별
+                        서버 접근 허용 및 차단 결과를 확인했습니다.
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skill-list">
+                <span>Linux</span>
+                <span>Windows Server</span>
+                <span>Active Directory</span>
+                <span>FreeIPA</span>
+                <span>MySQL</span>
+                <span>Apache</span>
+                <span>DNS</span>
+                <span>Network</span>
+                <span>Firewall</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>SUPERNOVA | Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
