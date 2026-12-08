@@ -302,3 +302,40 @@ button:focus-visible {
         padding: 18px;
     }
 }
+/* 데스크톱 첫 화면 최적화 */
+@media (min-width: 1025px) and (max-height: 850px) {
+    main {
+        padding-top: 16px;
+    }
+
+    #about {
+        padding: 16px 20px;
+        margin-bottom: 16px;
+    }
+
+    #about p {
+        margin: 6px 0;
+    }
+
+    .page-purpose {
+        padding: 10px 14px;
+        margin-top: 10px;
+    }
+
+    .project-card {
+        padding: 14px;
+    }
+
+    .project-card p {
+        margin: 5px 0;
+        line-height: 1.5;
+    }
+
+    .project-grid {
+        gap: 14px;
+    }
+
+    .evidence {
+        padding: 10px;
+    }
+}
