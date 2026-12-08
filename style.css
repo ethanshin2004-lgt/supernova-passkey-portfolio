@@ -215,3 +215,90 @@ footer {
         scroll-behavior: auto;
     }
 }
+
+/* 페이지 제작 목적 */
+.page-purpose {
+    margin-top: 20px;
+    padding: 16px;
+    border-left: 3px solid #60a5fa;
+    background-color: #1e293b;
+    border-radius: 6px;
+    line-height: 1.8;
+}
+
+/* 공개 및 비공개 정보 정책 */
+#privacy {
+    margin-top: 24px;
+    padding: 20px;
+    background-color: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 14px;
+}
+
+#privacy h3 {
+    color: #93c5fd;
+    font-size: 17px;
+    margin: 12px 0 8px;
+}
+
+#privacy ul {
+    padding-left: 24px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 키보드 접근성 */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+}
+/* 프로젝트 카드 정렬 */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.evidence-btn {
+    margin-top: auto;
+}
+
+/* 태블릿 화면 */
+@media (max-width: 1024px) {
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 모바일 화면 */
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+}
