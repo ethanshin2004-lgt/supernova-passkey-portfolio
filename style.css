@@ -339,3 +339,33 @@ button:focus-visible {
         padding: 10px;
     }
 }
+@media (min-width: 1025px) and (max-height: 850px) {
+    #about {
+        padding: 12px 16px;
+        margin-bottom: 10px;
+    }
+
+    #about h1 {
+        margin: 6px 0;
+    }
+
+    #projects {
+        margin-top: 12px;
+    }
+
+    #projects h2 {
+        margin: 0 0 10px;
+    }
+
+    .project-card h3 {
+        margin: 6px 0;
+    }
+
+    .project-card p {
+        margin: 4px 0;
+    }
+
+    .evidence {
+        margin-top: 8px;
+    }
+}
