@@ -1,0 +1,8 @@
+﻿.env
+.env.*
+artifacts/
+tests/
+scripts/
+database/
+coverage/
+*.log

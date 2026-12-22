@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="data:,">
     <script src="script.js" defer></script>
+    <script src="vendor/webauthn.js" defer></script>
+    <script src="passkey.js" defer></script>
 </head>
 <body>
 
@@ -19,6 +21,7 @@
                 <a href="#projects">PROJECTS</a>
                 <a href="#skills">SKILLS</a>
                 <a href="#privacy">PRIVACY</a>
+<a href="#private-vault">PRIVATE</a>
             </div>
         </nav>
     </header>
@@ -207,7 +210,52 @@
                 <li>비밀번호, API 키 및 인증 토큰</li>
             </ul>
         </section>
-    </main>
+
+<section id="private-vault" class="private-vault">
+    <span class="vault-badge">PRIVATE AREA</span>
+    <h2>Private Workspace</h2>
+    <p>패스키 인증을 완료한 사용자만 접근할 수 있는 공간입니다.</p>
+
+    <div id="vault-locked" class="vault-panel">
+        <h3>비공개 공간 잠김</h3>
+        <p>패스키로 로그인해 주세요.</p>
+
+        <label for="passkey-username">사용자 이름</label>
+        <input id="passkey-username"
+               type="text"
+               maxlength="32"
+               autocomplete="username"
+               placeholder="사용자 이름 입력">
+
+        <div class="vault-actions">
+            <button id="passkey-register" type="button" disabled>
+                패스키 등록
+            </button>
+            <button id="passkey-login" type="button" disabled>
+                패스키 로그인
+            </button>
+        </div>
+    </div>
+
+    <p id="vault-status" role="status">
+        패스키 인증 대기 중
+    </p>
+
+    <div id="vault-content" hidden>
+        <h3>비공개 자료</h3>
+        <div id="private-items"></div>
+
+        <h3>등록된 패스키</h3>
+        <div id="passkey-list"></div>
+
+        <div class="vault-actions">
+            <button id="passkey-add" type="button">패스키 추가</button>
+            <button id="passkey-logout" type="button">로그아웃</button>
+        </div>
+    </div>
+</section>
+
+</main>
 
     <footer>
         <p>SUPERNOVA | Personal Portfolio</p>

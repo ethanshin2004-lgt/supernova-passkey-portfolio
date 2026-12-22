@@ -1,0 +1,10 @@
+﻿node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+coverage/
+*.log
+artifacts/
+.vercel
+.env*

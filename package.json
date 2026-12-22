@@ -1,0 +1,29 @@
+{
+  "name": "supernova-passkey-portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "public/script.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ethanshin2004-lgt/supernova-passkey-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ethanshin2004-lgt/supernova-passkey-portfolio/issues"
+  },
+  "homepage": "https://github.com/ethanshin2004-lgt/supernova-passkey-portfolio#readme",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@simplewebauthn/browser": "^14.2.0",
+    "@simplewebauthn/server": "^14.2.1"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
